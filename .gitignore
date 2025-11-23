@@ -1,0 +1,21 @@
+# Environment Variables
+.env
+
+# Google Credentials
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.spec
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/

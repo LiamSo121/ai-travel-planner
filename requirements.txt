@@ -1,0 +1,10 @@
+streamlit
+amadeus
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+fpdf
+google-search-results
+google-api-python-client
+python-dotenv
+fpdf
